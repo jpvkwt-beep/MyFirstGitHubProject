@@ -1,0 +1,10 @@
+MY FIRST GITHUB PROJECT
+
+I am learning Git and GitHub.
+
+My training topics:
+1. Git installation
+2. Git configuration
+3. Repository management
+4. Version control
+5. GitHub collaboration
